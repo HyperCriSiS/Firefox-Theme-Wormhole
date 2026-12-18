@@ -1,6 +1,7 @@
 <p align="center"><img src="icons/icon-128.png" alt="Wormhole icon" width="128"></p>
 
 # Wormhole
+# The Addon is still missing some important parts. 
 
 **A Firefox and Waterfox theme where one picture runs seamlessly across the header and the new tab page. Pick one from the gallery or use your own.**
 
